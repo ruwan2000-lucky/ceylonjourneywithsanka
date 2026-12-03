@@ -1,0 +1,1685 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ceylon Journeys With Sanka | Sri Lanka Tours & Adventures</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ddNavy: '#0A1F1C',     /* Deep Forest Dark Green */
+                        ddBlue: '#11302A',     /* Rich Nature Dark Green */
+                        ddGold: '#F39C12',
+                        ddGreen: '#25D366',
+                        cardBrown: '#5C4018',
+                        cardGreen: '#0E5A3C',
+                        cardPurple: '#2C255B',
+                        cardEarth: '#2B2B1D',
+                        cardSlate: '#1F1F2E',
+                        cardMagenta: '#4A1236'
+                    },
+                    fontFamily: {
+                        serif: ['Cinzel', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(10, 31, 28, 0.75) 0%, rgba(10, 31, 28, 0.45) 50%, rgba(10, 31, 28, 0.95) 100%);
+        }
+        .text-glow {
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800 antialiased selection:bg-ddGold selection:text-white min-h-screen flex flex-col">
+
+<!-- HEADER SECTION (LIGHT GREEN TOP + BLACK MENU BAR) -->
+    <header class="w-full shadow-md sticky top-0 z-50">
+        
+        <!-- Top Light Green Section -->
+        <div style="background-color: #A3E4D7;" class="py-2 px-4 text-center border-b border-emerald-300">
+            <a href="index.html" class="inline-flex items-center justify-center gap-3">
+                <!-- Logo Image -->
+                <img src="logo.jpg" alt="Ceylon Journeys With Sanka Logo" class="h-10 sm:h-12 w-auto rounded-full shadow-sm object-contain">
+                
+                <div class="text-left">
+                    <h1 style="font-family: 'Playfair Display', serif;" class="text-lg sm:text-2xl font-extrabold text-emerald-950 tracking-wide leading-tight">
+                        Ceylon Journeys <span class="italic font-bold text-emerald-900">With Sanka</span>
+                    </h1>
+                    <p class="text-[10px] sm:text-xs uppercase tracking-widest text-emerald-900 font-bold">Explore Sri Lanka With Us</p>
+                </div>
+            </a>
+        </div>
+
+        <!-- Bottom Black Menu Bar -->
+        <nav class="bg-black py-2.5 px-4">
+            <div class="max-w-6xl mx-auto flex flex-wrap justify-center items-center gap-3 sm:gap-8 text-xs sm:text-sm font-semibold text-white">
+                <a href="#home" class="hover:text-amber-400 transition duration-300 px-2 py-1">Home</a>
+                <a href="#tours" class="hover:text-amber-400 transition duration-300 px-2 py-1">Our Main Tours</a>
+                <a href="#memories" class="hover:text-amber-400 transition duration-300 px-2 py-1">Memories</a>
+                <a href="#reviews" class="hover:text-amber-400 transition duration-300 px-2 py-1">Reviews</a>
+                <a href="#contact" class="hover:text-amber-400 transition duration-300 px-2 py-1">Contact Us</a>
+            </div>
+        </nav>
+    </header>
+
+       
+<!-- 2. HERO SECTION -->
+    <section id="home" class="relative min-h-[85vh] sm:min-h-[90vh] flex items-center justify-center text-center text-white overflow-hidden">
+       <div id="hero-slideshow" class="absolute inset-0 z-0 overflow-hidden bg-black">
+            <img src="Welcome.jpg" alt="Sri Lanka Landscape 1" class="hero-slide active absolute inset-0 w-full h-full object-cover">
+            <img src="slide2.jpg" alt="Sri Lanka Landscape 2" class="hero-slide absolute inset-0 w-full h-full object-cover">
+            <img src="slide3.jpg" alt="Sri Lanka Landscape 3" class="hero-slide absolute inset-0 w-full h-full object-cover">
+            <img src="slide4.jpg" alt="Sri Lanka Landscape 4" class="hero-slide absolute inset-0 w-full h-full object-cover">
+            <img src="slide5.jpg" alt="Sri Lanka Landscape 5" class="hero-slide absolute inset-0 w-full h-full object-cover">
+            <img src="slide6.jpg" alt="Sri Lanka Landscape 6" class="hero-slide absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+
+        <style>
+            .hero-slide {
+                opacity: 0;
+                transform: scale(1);
+                transition: opacity 1.5s ease-in-out, transform 7s ease-out;
+                will-change: opacity, transform;
+            }
+            .hero-slide.active {
+                opacity: 1;
+                transform: scale(1.08);
+            }
+        </style>
+
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                const slides = document.querySelectorAll("#hero-slideshow .hero-slide");
+                let currentSlide = 0;
+
+                if (slides.length > 1) {
+                    setInterval(() => {
+                        slides[currentSlide].classList.remove("active");
+                        currentSlide = (currentSlide + 1) % slides.length;
+                        slides[currentSlide].classList.add("active");
+                    }, 5000); // තත්පර 5කට වරක් photo එක මාරු වේ
+                }
+            });
+        </script>
+
+        <div class="relative z-10 max-w-3xl mx-auto px-6 -mt-10 flex flex-col items-center">
+            <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight -mt-16 sm:-mt-24 mb-4 leading-tight text-green-500 drop-shadow-lg">
+    DISCOVER THE MAGIC OF SRI LANKA
+</h1>
+            <p class="text-sm sm:text-lg text-gray-200 mb-8 max-w-xl font-light leading-relaxed">
+                
+
+
+
+
+            <div class="mt-18 sm:mt-20 flex flex-row items-center justify-center gap-6">
+                <!--Book Now Button-->
+                <a href="#booking-section" class="bg-ddGold hover:bg-amber-600 text-white font-bold py-3 px-6 rounded-full shadow-xl transition flex items-center justify-center gap-2 text-sm sm:text-base">
+                    <i class="fas fa-calendar-alt"></i> Book Now
+                </a>
+
+                <!--WhatsApp Us Button-->
+                <a href="https://wa.me/94778967939?text=Hi%20Sanka!%20I'd%20like%20to%20inquire%20about%20your%20Sri%20Lanka%20tours." target="_blank" class="bg-ddGreen hover:bg-emerald-600 text-white font-bold py-3 px-5 rounded-full shadow-xl transition flex items-center justify-center gap-2 text-sm sm:text-base">
+                    <i class="fab fa-whatsapp text-lg"></i> WhatsApp Us
+                </a>
+
+                
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. STATS COUNTER BANNER -->
+    <section class="bg-[#0D2420] border-y border-emerald-950 text-white py-8">
+        <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div class="p-2">
+                <h3 class="font-serif text-3xl sm:text-4xl font-extrabold text-ddGold">500+</h3>
+                <p class="text-xs sm:text-sm font-medium uppercase tracking-wider text-gray-300 mt-1">HAPPY TRAVELERS</p>
+            </div>
+            <div class="p-2">
+                <h3 class="font-serif text-3xl sm:text-4xl font-extrabold text-ddGold">50+</h3>
+                <p class="text-xs sm:text-sm font-medium uppercase tracking-wider text-gray-300 mt-1">DESTINATIONS</p>
+            </div>
+            <div class="p-2">
+                <h3 class="font-serif text-3xl sm:text-4xl font-extrabold text-ddGold">15+</h3>
+                <p class="text-xs sm:text-sm font-medium uppercase tracking-wider text-gray-300 mt-1">VEHICLE FLEET</p>
+            </div>
+            <div class="p-2">
+                <h3 class="font-serif text-3xl sm:text-4xl font-extrabold text-ddGold">10+</h3>
+                <p class="text-xs sm:text-sm font-medium uppercase tracking-wider text-gray-300 mt-1">YEARS EXPERIENCE</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- MAIN TOURS SECTION (3 PER ROW x 2 ROWS = 6 PACKAGES) -->
+    <section id="tours" class="py-16 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-800 font-serif">Our Main Tours</h2>
+                <div class="w-24 h-1 bg-amber-500 mx-auto mt-2 rounded-full"></div>
+                <p class="text-gray-600 mt-2 text-sm sm:text-base">Handcrafted Sri Lankan journeys covering iconic heritage sites, misty hills & golden beaches</p>
+            </div>
+
+            <!-- 3 Columns Grid (3x2 Layout) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- 1. Day Escapes -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52">
+                            <img src="dayescape.jpg" alt="Day Escapes" class="w-full h-full object-cover">
+                            <span class="absolute top-3 right-3 bg-amber-500 text-slate-900 text-xs font-bold px-3 py-1 rounded-full shadow">1 Day</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-800 font-serif">Day Escapes</h3>
+                            <p class="text-xs text-amber-600 font-semibold mt-1">📍 Covers: Kandy • Sigiriya • Dambulla • Pinnawala • Galle</p>
+                            <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                                Short on time? Enjoy single-day excursions to the Temple of the Tooth, Sigiriya Lion Rock, Pinnawala Elephant Orphanage, or the historic Galle Dutch Fort.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <label for="booking-toggle" class="cursor-pointer block text-center w-full bg-slate-900 hover:bg-amber-500 hover:text-slate-900 text-white font-bold py-2.5 rounded-xl text-sm transition">
+                            Book This Tour
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 2. Cultural Heritage Triangle -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52">
+                            <img src="culture.jpg" alt="Cultural Heritage Tour" class="w-full h-full object-cover">
+                            <span class="absolute top-3 right-3 bg-amber-500 text-slate-900 text-xs font-bold px-3 py-1 rounded-full shadow">3 - 4 Days</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-800 font-serif">Cultural Heritage</h3>
+                            <p class="text-xs text-amber-600 font-semibold mt-1">📍 Covers: Anuradhapura • Polonnaruwa • Sigiriya • Kandy</p>
+                            <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                                Step back in time exploring ancient kingdoms, sacred stupas, Dambulla Cave Temple, traditional Kandyan cultural shows, and spice gardens.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <label for="booking-toggle" class="cursor-pointer block text-center w-full bg-slate-900 hover:bg-amber-500 hover:text-slate-900 text-white font-bold py-2.5 rounded-xl text-sm transition">
+                            Book This Tour
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 3. Hill Country & Scenic Train -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52">
+                            <img src="Hill.jpg" alt="Hill Country Tour" class="w-full h-full object-cover">
+                            <span class="absolute top-3 right-3 bg-amber-500 text-slate-900 text-xs font-bold px-3 py-1 rounded-full shadow">4 - 5 Days</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-800 font-serif">Misty Hill Country</h3>
+                            <p class="text-xs text-amber-600 font-semibold mt-1">📍 Covers: Nuwara Eliya • Ella • Horton Plains • Nine Arch Bridge</p>
+                            <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                                Experience lush tea plantations, cascading waterfalls, Little Adam's Peak, and the world-famous scenic train ride from Nanu Oya to Ella.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <label for="booking-toggle" class="cursor-pointer block text-center w-full bg-slate-900 hover:bg-amber-500 hover:text-slate-900 text-white font-bold py-2.5 rounded-xl text-sm transition">
+                            Book This Tour
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 4. Wildlife & Safari Adventure -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52">
+                            <img src="wildlifesafari.jpg" alt="Wildlife Safari Tour" class="w-full h-full object-cover">
+                            <span class="absolute top-3 right-3 bg-amber-500 text-slate-900 text-xs font-bold px-3 py-1 rounded-full shadow">3 - 5 Days</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-800 font-serif">Wildlife & Safaris</h3>
+                            <p class="text-xs text-amber-600 font-semibold mt-1">📍 Covers: Yala • Udawalawe • Minneriya • Sinharaja</p>
+                            <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                                Thrilling 4x4 jeep safaris to spot elusive Sri Lankan leopards, wild elephant gatherings, sloth bears, and exotic birds in lush rainforests.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <label for="booking-toggle" class="cursor-pointer block text-center w-full bg-slate-900 hover:bg-amber-500 hover:text-slate-900 text-white font-bold py-2.5 rounded-xl text-sm transition">
+                            Book This Tour
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 5. Southern Coast & Beach Bliss -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52">
+                            <img src="southbeach.jpg" alt="Southern Beach Tour" class="w-full h-full object-cover">
+                            <span class="absolute top-3 right-3 bg-amber-500 text-slate-900 text-xs font-bold px-3 py-1 rounded-full shadow">4 - 6 Days</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-800 font-serif">Southern Beach Bliss</h3>
+                            <p class="text-xs text-amber-600 font-semibold mt-1">📍 Covers: Bentota • Hikkaduwa • Unawatuna • Mirissa • Hiriketiya</p>
+                            <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                                Relax on golden beaches, go whale watching in Mirissa, surf the waves in Weligama, and visit sea turtle hatcheries along the coast.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <label for="booking-toggle" class="cursor-pointer block text-center w-full bg-slate-900 hover:bg-amber-500 hover:text-slate-900 text-white font-bold py-2.5 rounded-xl text-sm transition">
+                            Book This Tour
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 6. Grand Round Island Tour -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-52">
+                            <img src="roundlanka.jpg" alt="Grand Round Tour" class="w-full h-full object-cover">
+                            <span class="absolute top-3 right-3 bg-amber-500 text-slate-900 text-xs font-bold px-3 py-1 rounded-full shadow">7 - 14 Days</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-800 font-serif">Grand Island Tour</h3>
+                            <p class="text-xs text-amber-600 font-semibold mt-1">📍 Covers: Negombo • Sigiriya • Kandy • Ella • Yala • Mirissa</p>
+                            <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                                The complete Sri Lankan experience! Combining ancient culture, cool misty mountains, wildlife safaris, and tropical beaches in one seamless trip.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <label for="booking-toggle" class="cursor-pointer block text-center w-full bg-slate-900 hover:bg-amber-500 hover:text-slate-900 text-white font-bold py-2.5 rounded-xl text-sm transition">
+                            Book This Tour
+                        </label>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+<!-- SPECIAL FEATURED TOUR: KANDY CITY TOUR -->
+            <div class="mt-10 bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 rounded-2xl shadow-2xl overflow-hidden border-2 border-amber-500/60">
+                <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
+                    
+                    <!-- Image Side (5 Columns on Desktop) -->
+                    <div class="lg:col-span-5 relative h-64 sm:h-80 lg:h-full">
+                        <img src="Kandycity.jpg" alt="Special Kandy City Tour" class="w-full h-full object-cover">
+                        <span class="absolute top-4 left-4 bg-amber-500 text-slate-900 text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow-lg uppercase tracking-wider">
+                            ⭐ Special City Tour
+                        </span>
+                    </div>
+
+                    <!-- Content Side (7 Columns on Desktop) -->
+                    <div class="lg:col-span-7 p-6 sm:p-8 text-white">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <h3 class="text-2xl sm:text-3xl font-extrabold font-serif text-amber-400">
+                                Special Kandy City Tour
+                            </h3>
+                            <span class="text-xs font-bold bg-white/10 text-amber-300 px-3 py-1 rounded-full border border-amber-500/30">
+                                Full Day / Half Day
+                            </span>
+                        </div>
+
+                        <p class="text-xs sm:text-sm text-amber-300 font-semibold mb-4">
+                            📍 Highlights: Temple of the Tooth (Dalada Maligawa) • Nelligala • Ambuluwawa Tower • Kandyan Cultural Dance • Peradeniya Botanical Garden • View Point
+                        </p>
+
+                        <p class="text-sm text-gray-300 leading-relaxed mb-6">
+                            Discover the royal hill capital of Sri Lanka! Pay homage at the sacred Sri Dalada Maligawa, witness breathtaking 360° mountain views from Nelligala International Buddhist Center and Ambuluwawa Tower, stroll through Royal Botanical Gardens, and end your evening with an authentic Kandyan Cultural Dance & Fire Show.
+                        </p>
+
+                        <!-- Action Button (Connected to Pure CSS Booking Pop-up) -->
+                        <div class="flex flex-wrap items-center gap-4">
+                            <label for="booking-toggle" class="cursor-pointer inline-block bg-amber-500 hover:bg-amber-400 text-slate-900 font-extrabold px-8 py-3 rounded-xl text-sm sm:text-base transition shadow-lg">
+                                Book Now
+                            </label>
+                            <span class="text-xs text-gray-400">
+                                * Customizable pickup from Kandy, Colombo, or Negombo
+                            </span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+    </section>
+
+<!-- POPULAR DESTINATIONS SECTION (CLICKABLE WITH PURE CSS POP-UPS) -->
+    <section id="destinations" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-800 font-serif">Popular Destinations</h2>
+                <div class="w-24 h-1 bg-amber-500 mx-auto mt-2 rounded-full"></div>
+                <p class="text-gray-600 mt-2 text-sm sm:text-base">Click on any destination to discover why travelers love visiting</p>
+            </div>
+
+            <!-- 4x2 Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- 1. Kandy -->
+                <label for="dest-kandy" class="cursor-pointer group relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 h-64 block">
+                    <img src="kandy.jpg" alt="Kandy" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex flex-col justify-end p-5">
+                        <span class="text-xs text-amber-400 font-bold uppercase tracking-wider">Cultural Capital</span>
+                        <h3 class="text-xl font-bold text-white font-serif">Kandy</h3>
+                        <span class="text-xs text-gray-300 mt-1 group-hover:text-amber-300 transition">Click to explore →</span>
+                    </div>
+                </label>
+
+                <!-- 2. Sigiriya -->
+                <label for="dest-sigiriya" class="cursor-pointer group relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 h-64 block">
+                    <img src="sigiriya.jpg" alt="Sigiriya" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex flex-col justify-end p-5">
+                        <span class="text-xs text-amber-400 font-bold uppercase tracking-wider">8th Wonder</span>
+                        <h3 class="text-xl font-bold text-white font-serif">Sigiriya</h3>
+                        <span class="text-xs text-gray-300 mt-1 group-hover:text-amber-300 transition">Click to explore →</span>
+                    </div>
+                </label>
+
+                <!-- 3. Ella -->
+                <label for="dest-ella" class="cursor-pointer group relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 h-64 block">
+                    <img src="ella.jpg" alt="Ella" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex flex-col justify-end p-5">
+                        <span class="text-xs text-amber-400 font-bold uppercase tracking-wider">Misty Mountains</span>
+                        <h3 class="text-xl font-bold text-white font-serif">Ella</h3>
+                        <span class="text-xs text-gray-300 mt-1 group-hover:text-amber-300 transition">Click to explore →</span>
+                    </div>
+                </label>
+
+                <!-- 4. Nuwara Eliya -->
+                <label for="dest-nuwaraeliya" class="cursor-pointer group relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 h-64 block">
+                    <img src="nuwaraeliya.jpg" alt="Nuwara Eliya" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex flex-col justify-end p-5">
+                        <span class="text-xs text-amber-400 font-bold uppercase tracking-wider">Little England</span>
+                        <h3 class="text-xl font-bold text-white font-serif">Nuwara Eliya</h3>
+                        <span class="text-xs text-gray-300 mt-1 group-hover:text-amber-300 transition">Click to explore →</span>
+                    </div>
+                </label>
+
+                <!-- 5. Yala National Park -->
+                <label for="dest-yala" class="cursor-pointer group relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 h-64 block">
+                    <img src="yalan.jpg" alt="Yala National Park" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex flex-col justify-end p-5">
+                        <span class="text-xs text-amber-400 font-bold uppercase tracking-wider">Wildlife Safari</span>
+                        <h3 class="text-xl font-bold text-white font-serif">Yala</h3>
+                        <span class="text-xs text-gray-300 mt-1 group-hover:text-amber-300 transition">Click to explore →</span>
+                    </div>
+                </label>
+
+                <!-- 6. Mirissa -->
+                <label for="dest-mirissa" class="cursor-pointer group relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 h-64 block">
+                    <img src="mirissa.jpg" alt="Mirissa" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex flex-col justify-end p-5">
+                        <span class="text-xs text-amber-400 font-bold uppercase tracking-wider">Tropical Paradise</span>
+                        <h3 class="text-xl font-bold text-white font-serif">Mirissa</h3>
+                        <span class="text-xs text-gray-300 mt-1 group-hover:text-amber-300 transition">Click to explore →</span>
+                    </div>
+                </label>
+
+                <!-- 7. Galle Fort -->
+                <label for="dest-galle" class="cursor-pointer group relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 h-64 block">
+                    <img src="Gallefo.jpg" alt="Galle" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex flex-col justify-end p-5">
+                        <span class="text-xs text-amber-400 font-bold uppercase tracking-wider">Colonial Heritage</span>
+                        <h3 class="text-xl font-bold text-white font-serif">Galle Fort</h3>
+                        <span class="text-xs text-gray-300 mt-1 group-hover:text-amber-300 transition">Click to explore →</span>
+                    </div>
+                </label>
+
+                <!-- 8. Pinnawala -->
+                <label for="dest-pinnawala" class="cursor-pointer group relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 h-64 block">
+                    <img src="pinnawala.jpg" alt="Pinnawala" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex flex-col justify-end p-5">
+                        <span class="text-xs text-amber-400 font-bold uppercase tracking-wider">Gentle Giants</span>
+                        <h3 class="text-xl font-bold text-white font-serif">Pinnawala</h3>
+                        <span class="text-xs text-gray-300 mt-1 group-hover:text-amber-300 transition">Click to explore →</span>
+                    </div>
+                </label>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- DESTINATION INFO POP-UP MODALS (PURE CSS - NO JS NEEDED) -->
+
+    <!-- 1. KANDY MODAL -->
+    <input type="checkbox" id="dest-kandy" class="hidden peer/kandy" />
+    <div class="fixed inset-0 bg-black/75 z-[990] hidden peer-checked/kandy:flex items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl relative">
+            <img src="Kandy.jpg" alt="Kandy" class="w-full h-48 object-cover">
+            <label for="dest-kandy" class="cursor-pointer absolute top-3 right-3 bg-black/60 hover:bg-black text-white text-xl font-bold w-8 h-8 flex items-center justify-center rounded-full">&times;</label>
+            <div class="p-6">
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-wider">UNESCO World Heritage City</span>
+                <h3 class="text-2xl font-bold text-slate-800 font-serif mt-1">Why Travelers Love Kandy</h3>
+                <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                    Nestled among misty hills, Kandy is the spiritual and cultural heart of Sri Lanka. Travelers flock here to visit the sacred <strong>Temple of the Tooth Relic (Sri Dalada Maligawa)</strong>, walk around the scenic Kandy Lake, witness vibrant traditional Kandyan dance & fire shows, and explore the lush Peradeniya Royal Botanical Gardens.
+                </p>
+                <div class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between">
+                    <label for="dest-kandy" class="cursor-pointer text-xs font-semibold text-gray-500 hover:text-slate-800">Close</label>
+                    <label for="booking-toggle" class="cursor-pointer bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold px-5 py-2 rounded-lg text-xs transition">Book Kandy Tour</label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. SIGIRIYA MODAL -->
+    <input type="checkbox" id="dest-sigiriya" class="hidden peer/sigiriya" />
+    <div class="fixed inset-0 bg-black/75 z-[990] hidden peer-checked/sigiriya:flex items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl relative">
+            <img src="sigiriya.jpg" alt="Sigiriya" class="w-full h-48 object-cover">
+            <label for="dest-sigiriya" class="cursor-pointer absolute top-3 right-3 bg-black/60 hover:bg-black text-white text-xl font-bold w-8 h-8 flex items-center justify-center rounded-full">&times;</label>
+            <div class="p-6">
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-wider">Ancient Lion Rock Fortress</span>
+                <h3 class="text-2xl font-bold text-slate-800 font-serif mt-1">Why Travelers Love Sigiriya</h3>
+                <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                    Rising dramatically 200 meters above the surrounding jungle, Sigiriya is often called the <strong>8th Wonder of the World</strong>. Visitors are amazed by its 5th-century royal palace ruins, ancient water gardens, world-famous frescoes, and the breathtaking 360-degree sunrise views from the summit and nearby Pidurangala Rock.
+                </p>
+                <div class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between">
+                    <label for="dest-sigiriya" class="cursor-pointer text-xs font-semibold text-gray-500 hover:text-slate-800">Close</label>
+                    <label for="booking-toggle" class="cursor-pointer bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold px-5 py-2 rounded-lg text-xs transition">Book Sigiriya Tour</label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. ELLA MODAL -->
+    <input type="checkbox" id="dest-ella" class="hidden peer/ella" />
+    <div class="fixed inset-0 bg-black/75 z-[990] hidden peer-checked/ella:flex items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl relative">
+            <img src="ella.jpg" alt="Ella" class="w-full h-48 object-cover">
+            <label for="dest-ella" class="cursor-pointer absolute top-3 right-3 bg-black/60 hover:bg-black text-white text-xl font-bold w-8 h-8 flex items-center justify-center rounded-full">&times;</label>
+            <div class="p-6">
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-wider">Hiker's & Nature Lover's Haven</span>
+                <h3 class="text-2xl font-bold text-slate-800 font-serif mt-1">Why Travelers Love Ella</h3>
+                <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                    Famous for its laid-back vibe, cool climate, and dramatic mountain gaps, Ella is a bucket-list stop for every traveler. Highlights include watching the iconic blue train cross the <strong>Nine Arch Bridge</strong>, hiking Little Adam's Peak and Ella Rock, and swimming beneath Ravana Falls.
+                </p>
+                <div class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between">
+                    <label for="dest-ella" class="cursor-pointer text-xs font-semibold text-gray-500 hover:text-slate-800">Close</label>
+                    <label for="booking-toggle" class="cursor-pointer bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold px-5 py-2 rounded-lg text-xs transition">Book Ella Tour</label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. NUWARA ELIYA MODAL -->
+    <input type="checkbox" id="dest-nuwaraeliya" class="hidden peer/nuwaraeliya" />
+    <div class="fixed inset-0 bg-black/75 z-[990] hidden peer-checked/nuwaraeliya:flex items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl relative">
+            <img src="nuwaraeliya.jpg" alt="Nuwara Eliya" class="w-full h-48 object-cover">
+            <label for="dest-nuwaraeliya" class="cursor-pointer absolute top-3 right-3 bg-black/60 hover:bg-black text-white text-xl font-bold w-8 h-8 flex items-center justify-center rounded-full">&times;</label>
+            <div class="p-6">
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-wider">Ceylon Tea Country</span>
+                <h3 class="text-2xl font-bold text-slate-800 font-serif mt-1">Why Travelers Love Nuwara Eliya</h3>
+                <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                    Known as <strong>"Little England"</strong> for its colonial architecture and crisp mountain air, Nuwara Eliya is surrounded by endless emerald-green tea estates. Travelers love touring authentic Ceylon tea factories, boating on Gregory Lake, and visiting Horton Plains & World's End.
+                </p>
+                <div class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between">
+                    <label for="dest-nuwaraeliya" class="cursor-pointer text-xs font-semibold text-gray-500 hover:text-slate-800">Close</label>
+                    <label for="booking-toggle" class="cursor-pointer bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold px-5 py-2 rounded-lg text-xs transition">Book Hill Country Tour</label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. YALA MODAL -->
+    <input type="checkbox" id="dest-yala" class="hidden peer/yala" />
+    <div class="fixed inset-0 bg-black/75 z-[990] hidden peer-checked/yala:flex items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl relative">
+            <img src="yala1.jpg" alt="Yala" class="w-full h-48 object-cover">
+            <label for="dest-yala" class="cursor-pointer absolute top-3 right-3 bg-black/60 hover:bg-black text-white text-xl font-bold w-8 h-8 flex items-center justify-center rounded-full">&times;</label>
+            <div class="p-6">
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-wider">Premier Leopard Sanctuary</span>
+                <h3 class="text-2xl font-bold text-slate-800 font-serif mt-1">Why Travelers Love Yala</h3>
+                <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                    Yala boasts one of the highest densities of <strong>wild leopards</strong> in the world. An early morning 4x4 jeep safari offers thrilling encounters with leopards, sloth bears, herds of wild elephants, crocodiles, and hundreds of exotic bird species in their natural habitat.
+                </p>
+                <div class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between">
+                    <label for="dest-yala" class="cursor-pointer text-xs font-semibold text-gray-500 hover:text-slate-800">Close</label>
+                    <label for="booking-toggle" class="cursor-pointer bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold px-5 py-2 rounded-lg text-xs transition">Book Safari Tour</label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. MIRISSA MODAL -->
+    <input type="checkbox" id="dest-mirissa" class="hidden peer/mirissa" />
+    <div class="fixed inset-0 bg-black/75 z-[990] hidden peer-checked/mirissa:flex items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl relative">
+            <img src="mirissa.jpg" alt="Mirissa" class="w-full h-48 object-cover">
+            <label for="dest-mirissa" class="cursor-pointer absolute top-3 right-3 bg-black/60 hover:bg-black text-white text-xl font-bold w-8 h-8 flex items-center justify-center rounded-full">&times;</label>
+            <div class="p-6">
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-wider">Whales, Surfing & Sunsets</span>
+                <h3 class="text-2xl font-bold text-slate-800 font-serif mt-1">Why Travelers Love Mirissa</h3>
+                <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                    With palm-fringed golden sands and turquoise waters, Mirissa is Sri Lanka's ultimate beach escape. It is world-famous for <strong>Blue Whale watching</strong> excursions, sunset views from Coconut Tree Hill, beginner-friendly surfing waves, and vibrant beachfront seafood dining.
+                </p>
+                <div class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between">
+                    <label for="dest-mirissa" class="cursor-pointer text-xs font-semibold text-gray-500 hover:text-slate-800">Close</label>
+                    <label for="booking-toggle" class="cursor-pointer bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold px-5 py-2 rounded-lg text-xs transition">Book Beach Tour</label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7. GALLE FORT MODAL -->
+    <input type="checkbox" id="dest-galle" class="hidden peer/galle" />
+    <div class="fixed inset-0 bg-black/75 z-[990] hidden peer-checked/galle:flex items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl relative">
+            <img src="Gallefo.jpg" alt="Galle Fort" class="w-full h-48 object-cover">
+            <label for="dest-galle" class="cursor-pointer absolute top-3 right-3 bg-black/60 hover:bg-black text-white text-xl font-bold w-8 h-8 flex items-center justify-center rounded-full">&times;</label>
+            <div class="p-6">
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-wider">17th-Century Coastal Fortress</span>
+                <h3 class="text-2xl font-bold text-slate-800 font-serif mt-1">Why Travelers Love Galle Fort</h3>
+                <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                    Built by the Portuguese and fortified by the Dutch, Galle Fort is a living UNESCO World Heritage monument. Travelers love strolling its cobblestone streets lined with boutique cafes, art galleries, the iconic white Lighthouse, and watching sunsets along the ocean ramparts.
+                </p>
+                <div class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between">
+                    <label for="dest-galle" class="cursor-pointer text-xs font-semibold text-gray-500 hover:text-slate-800">Close</label>
+                    <label for="booking-toggle" class="cursor-pointer bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold px-5 py-2 rounded-lg text-xs transition">Book Galle Tour</label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 8. PINNAWALA MODAL -->
+    <input type="checkbox" id="dest-pinnawala" class="hidden peer/pinnawala" />
+    <div class="fixed inset-0 bg-black/75 z-[990] hidden peer-checked/pinnawala:flex items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl relative">
+            <img src="pinnawala.jpg" alt="Pinnawala" class="w-full h-48 object-cover">
+            <label for="dest-pinnawala" class="cursor-pointer absolute top-3 right-3 bg-black/60 hover:bg-black text-white text-xl font-bold w-8 h-8 flex items-center justify-center rounded-full">&times;</label>
+            <div class="p-6">
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-wider">Unforgettable Wildlife Encounter</span>
+                <h3 class="text-2xl font-bold text-slate-800 font-serif mt-1">Why Travelers Love Pinnawala</h3>
+                <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                    Home to the world's largest herd of captive elephants, Pinnawala offers a heartwarming experience for families and animal lovers. Visitors can watch dozens of elephants strolling down to the Ma Oya river to bathe and play together just meters away.
+                </p>
+                <div class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between">
+                    <label for="dest-pinnawala" class="cursor-pointer text-xs font-semibold text-gray-500 hover:text-slate-800">Close</label>
+                    <label for="booking-toggle" class="cursor-pointer bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold px-5 py-2 rounded-lg text-xs transition">Book Day Tour</label>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- MEMORIES SLIDING GALLERY (NEWS TICKER STYLE WITH VIEW PHOTO BUTTON) -->
+    <section id="memories" class="py-16 bg-[#062E22] text-white overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-4 text-center mb-8">
+            <span class="text-amber-300 font-semibold text-xs sm:text-sm tracking-widest uppercase bg-black/40 px-4 py-1.5 rounded-full border border-amber-500/40">
+                ✨ Unforgettable Moments With Our Guests ✨
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold font-serif text-white mt-3">Memories & Tours Gallery</h2>
+            <div class="w-24 h-1 bg-amber-500 mx-auto mt-2 rounded-full"></div>
+            <p class="text-gray-300 mt-2 text-sm">Click "View Photo" to inspect any memory in full screen</p>
+        </div>
+
+        <!-- Sliding Marquee Container -->
+        <div class="relative w-full overflow-hidden flex py-4">
+            
+            <!-- CSS Animation Style for Smooth Scrolling -->
+            <style>
+                @keyframes marquee {
+                    0% { transform: translateX(0%); }
+                    100% { transform: translateX(-50%); }
+                }
+                .animate-marquee {
+                    display: flex;
+                    width: max-content;
+                    animation: marquee 35s linear infinite;
+                }
+                .animate-marquee:hover {
+                    animation-play-state: paused; /* මූසිකය තැබූ විට තාවකාලිකව නවතී */
+                }
+            </style>
+
+            <!-- Moving Track (Double images for infinite seamless loop) -->
+            <div class="animate-marquee flex gap-6">
+                
+                <!-- Set 1 (Collages 1 to 10) -->
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage1.jpg')">
+                    <img src="Collage1.jpg" alt="Memory 1" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage2.jpg')">
+                    <img src="Collage2.jpg" alt="Memory 2" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage3.jpg')">
+                    <img src="Collage3.jpg" alt="Memory 3" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage4.jpg')">
+                    <img src="Collage4.jpg" alt="Memory 4" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage5.jpg')">
+                    <img src="Collage5.jpg" alt="Memory 5" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage6.jpg')">
+                    <img src="Collage6.jpg" alt="Memory 6" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage7.jpg')">
+                    <img src="Collage7.jpg" alt="Memory 7" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage8.jpg')">
+                    <img src="Collage8.jpg" alt="Memory 8" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage9.jpg')">
+                    <img src="Collage9.jpg" alt="Memory 9" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage10.jpg')">
+                    <img src="Collage10.jpg" alt="Memory 10" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+
+                <!-- Set 2 (Duplicate for Seamless Infinite Loop) -->
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage1.jpg')">
+                    <img src="Collage1.jpg" alt="Memory 1" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage2.jpg')">
+                    <img src="Collage2.jpg" alt="Memory 2" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage3.jpg')">
+                    <img src="Collage3.jpg" alt="Memory 3" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage4.jpg')">
+                    <img src="Collage4.jpg" alt="Memory 4" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage5.jpg')">
+                    <img src="Collage5.jpg" alt="Memory 5" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage6.jpg')">
+                    <img src="Collage6.jpg" alt="Memory 6" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage7.jpg')">
+                    <img src="Collage7.jpg" alt="Memory 7" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage8.jpg')">
+                    <img src="Collage8.jpg" alt="Memory 8" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage9.jpg')">
+                    <img src="Collage9.jpg" alt="Memory 9" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+                <div class="group relative w-64 h-48 sm:w-80 sm:h-56 rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-500/40 bg-black flex-shrink-0 cursor-pointer" onclick="openMemoryModal('collage10.jpg')">
+                    <img src="Collage10.jpg" alt="Memory 10" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end justify-center pb-4">
+                        <span class="text-xs font-bold text-amber-300 bg-black/70 px-4 py-2 rounded-full backdrop-blur-md border border-amber-500/40 shadow-lg">🔍 View Full Photo</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX MODAL FOR MEMORY PHOTOS (Make sure this exists at the bottom) -->
+    <div id="memoryModal" class="fixed inset-0 bg-black/90 z-[995] hidden flex items-center justify-center p-4 backdrop-blur-md" onclick="closeMemoryModal()">
+        <div class="relative max-w-4xl w-full max-h-[90vh] flex items-center justify-center" onclick="event.stopPropagation()">
+            <button onclick="closeMemoryModal()" class="absolute -top-12 right-0 text-white hover:text-amber-400 text-3xl font-bold">&times;</button>
+            <img id="modalMemoryImg" src="" alt="Enlarged Memory" class="max-h-[85vh] max-w-full rounded-xl shadow-2xl object-contain border border-gray-700">
+        </div>
+    </div>
+    <!-- 7. QUOTE BANNER -->
+    <section class="py-16 bg-gradient-to-b from-[#0A1F1C] to-[#071714] text-white text-center">
+        <div class="max-w-2xl mx-auto px-6">
+            <h2 class="font-serif text-2xl sm:text-4xl font-extrabold leading-tight mb-3">
+                Not just an island... but the heartbeat of the world's beauty.
+            </h2>
+            <div class="w-16 h-1 bg-gradient-to-r from-red-500 via-amber-400 to-emerald-400 mx-auto my-4 rounded-full"></div>
+            <p class="text-xs sm:text-sm text-gray-300 mb-10 font-light">
+                Experience the stunning wildlife, breathtaking beaches, and magical landscapes
+            </p>
+        </div>
+    </section>
+
+    <!-- OUR FLEET SECTION -->
+    <section id="fleet" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-800 font-serif">Our Fleet</h2>
+                <div class="w-24 h-1 bg-amber-500 mx-auto mt-2 rounded-full"></div>
+                <p class="text-gray-600 mt-2 text-sm sm:text-base">Comfortable cars, vans, safari jeeps, tuk tuks & scooters for your Sri Lankan adventure</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <!-- 1. Car -->
+                <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:-translate-y-1 transition duration-300 border border-gray-100 text-center">
+                    <img src="Axio.jpg" alt="Comfortable Car" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-slate-800">Comfort Cars</h3>
+                        <p class="text-xs text-amber-600 font-semibold mt-1">Prius • Axio • Premio • Allion • Wagon R</p>
+                        <p class="text-xs text-gray-500 mt-2">1 - 3 Passengers. Fully AC, fuel-efficient sedans & hatchbacks with ample luggage space.</p>
+                    </div>
+                </div>
+                <!-- 2. KDH Van -->
+                <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:-translate-y-1 transition duration-300 border border-gray-100 text-center">
+                    <img src="AC.jpg" alt="Toyota KDH Van" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-slate-800">Toyota KDH Van</h3>
+                        <p class="text-xs text-amber-600 font-semibold mt-1">4 - 8 Passengers</p>
+                        <p class="text-xs text-gray-500 mt-2">Spacious, high-roof luxury van designed for comfortable group and family tours.</p>
+                    </div>
+                </div>
+                <!-- 3. Mini Bus -->
+                <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:-translate-y-1 transition duration-300 border border-gray-100 text-center">
+                    <img src="rosa.jpg" alt="Mini Bus" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-slate-800">Mini Bus / Traveller</h3>
+                        <p class="text-xs text-amber-600 font-semibold mt-1">9 - 15 Passengers</p>
+                        <p class="text-xs text-gray-500 mt-2">Perfect for large families, friend circles, or corporate group excursions.</p>
+                    </div>
+                </div>
+                <!-- 4. Safari Jeep -->
+                <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:-translate-y-1 transition duration-300 border border-gray-100 text-center">
+                    <img src="jeep.jpg" alt="Safari Jeep" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-slate-800">4x4 Safari Jeep</h3>
+                        <p class="text-xs text-amber-600 font-semibold mt-1">Yala / Wilpattu / Udawalawe</p>
+                        <p class="text-xs text-gray-500 mt-2">Modified 4x4 open-top jeeps for thrilling wildlife safaris and off-road tracks.</p>
+                    </div>
+                </div>
+                <!-- 5. Tuk Tuk -->
+                <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:-translate-y-1 transition duration-300 border border-gray-100 text-center">
+                    <img src="tuk.jpg" alt="Sri Lankan Tuk Tuk" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-slate-800">Classic Tuk Tuk</h3>
+                        <p class="text-xs text-amber-600 font-semibold mt-1">1 - 2 Passengers (City & Village Rides)</p>
+                        <p class="text-xs text-gray-500 mt-2">Experience the iconic Sri Lankan ride up close for town tours and short scenic trips.</p>
+                    </div>
+                </div>
+                <!-- 6. Scooty -->
+                <div class="bg-gray-50 rounded-xl shadow-md overflow-hidden hover:shadow-xl hover:-translate-y-1 transition duration-300 border border-gray-100 text-center">
+                    <img src="scooty.jpg" alt="Scooty Rental" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-slate-800">Scooter / Scooty</h3>
+                        <p class="text-xs text-amber-600 font-semibold mt-1">1 - 2 Riders (Rentals / Free Exploration)</p>
+                        <p class="text-xs text-gray-500 mt-2">Great for independent travelers wanting to explore coastal towns and hill areas freely.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- REVIEWS SECTION (AUTO-SCROLLING MARQUEE + NATURAL REVIEWS + ADD REVIEW MODAL) -->
+    <section id="reviews" style="background: linear-gradient(to bottom, #062E22, #0A1F1C);" class="py-16 text-white overflow-hidden relative border-t border-emerald-900">
+        
+        <div class="max-w-7xl mx-auto px-4 text-center mb-10">
+            <span class="text-amber-300 font-semibold text-xs sm:text-sm tracking-widest uppercase bg-black/40 px-4 py-1.5 rounded-full border border-amber-500/40">
+                ⭐ Trusted By Travelers Worldwide ⭐
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold font-serif text-white mt-3">What Our Guests Say</h2>
+            <div class="w-24 h-1 bg-amber-500 mx-auto mt-2 rounded-full"></div>
+            <p class="text-gray-300 mt-2 text-sm">Real experiences from happy guests who explored Sri Lanka with Sanka</p>
+
+            <!-- Add Review Button -->
+            <div class="mt-5">
+                <button onclick="openReviewModal()" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold px-5 py-2.5 rounded-full text-xs sm:text-sm shadow-lg transition transform hover:scale-105 inline-flex items-center gap-2 cursor-pointer">
+                    <span>✍️ Write a Review</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Sliding Reviews Marquee Container -->
+        <div class="relative w-full overflow-hidden flex py-4">
+            
+            <style>
+                @keyframes reviewMarquee {
+                    0% { transform: translateX(0%); }
+                    100% { transform: translateX(-50%); }
+                }
+                .animate-review-marquee {
+                    display: flex;
+                    width: max-content;
+                    animation: reviewMarquee 42s linear infinite;
+                }
+                .animate-review-marquee:hover {
+                    animation-play-state: paused;
+                }
+            </style>
+
+            <!-- Moving Track (Duplicated for seamless loop) -->
+            <div id="reviews-track" class="animate-review-marquee flex gap-6 px-3">
+                
+                <!-- SET 1 -->
+                <!-- Review 1 (UK - Natural Style) -->
+                <div class="w-80 sm:w-96 bg-black/50 backdrop-blur-md border border-emerald-800/80 hover:border-amber-400/60 rounded-2xl p-6 shadow-xl flex-shrink-0 flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-2.5">
+                                <span class="text-2xl">🇬🇧</span>
+                                <div class="text-left">
+                                    <h4 class="font-bold text-white text-sm">Oliver & Emma</h4>
+                                    <span class="text-[11px] text-emerald-400">United Kingdom</span>
+                                </div>
+                            </div>
+                            <span class="text-amber-400 text-xs">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="text-gray-300 text-xs sm:text-sm italic leading-relaxed text-left">
+                            "Just got back home from a 10 day trip with Sanka. Honestly couldnt ask for a better driver! He helped us get the Kandy to Ella train tickets which were sold out everywhere, and always knew the best spots for lunch without tourist prices. Thanks mate!"
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-emerald-900/60 flex justify-between items-center text-[10px] text-gray-400">
+                        <span>Verified Traveler</span>
+                        <span>10-Day Round Tour</span>
+                    </div>
+                </div>
+
+                <!-- Review 2 (India - Natural Style) -->
+                <div class="w-80 sm:w-96 bg-black/50 backdrop-blur-md border border-emerald-800/80 hover:border-amber-400/60 rounded-2xl p-6 shadow-xl flex-shrink-0 flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-2.5">
+                                <span class="text-2xl">🇮🇳</span>
+                                <div class="text-left">
+                                    <h4 class="font-bold text-white text-sm">Rahul Sharma & Family</h4>
+                                    <span class="text-[11px] text-emerald-400">India</span>
+                                </div>
+                            </div>
+                            <span class="text-amber-400 text-xs">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="text-gray-300 text-xs sm:text-sm italic leading-relaxed text-left">
+                            "Had an awesome 6 days trip across Kandy, Nuwara Eliya and Bentota. Sanka brother was very humble and took us to great pure veg Indian restaurants whenever we asked. Van was neat and comfortable for my parents too. Definitely recommended!"
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-emerald-900/60 flex justify-between items-center text-[10px] text-gray-400">
+                        <span>Verified Traveler</span>
+                        <span>Family Van Tour</span>
+                    </div>
+                </div>
+
+                <!-- Review 3 (China - Natural Style) -->
+                <div class="w-80 sm:w-96 bg-black/50 backdrop-blur-md border border-emerald-800/80 hover:border-amber-400/60 rounded-2xl p-6 shadow-xl flex-shrink-0 flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-2.5">
+                                <span class="text-2xl">🇨🇳</span>
+                                <div class="text-left">
+                                    <h4 class="font-bold text-white text-sm">Wei Chen & Lin</h4>
+                                    <span class="text-[11px] text-emerald-400">China</span>
+                                </div>
+                            </div>
+                            <span class="text-amber-400 text-xs">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="text-gray-300 text-xs sm:text-sm italic leading-relaxed text-left">
+                            "Very good driver and guide! Sanka always arrived 10 minutes early every morning. He helped us buy fresh king coconut on the road and took many nice photos for us at Sigiriya and Galle Fort. Thank you so much!"
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-emerald-900/60 flex justify-between items-center text-[10px] text-gray-400">
+                        <span>Verified Traveler</span>
+                        <span>Cultural & South Coast</span>
+                    </div>
+                </div>
+
+                <!-- Review 4 (Japan - Natural Style) -->
+                <div class="w-80 sm:w-96 bg-black/50 backdrop-blur-md border border-emerald-800/80 hover:border-amber-400/60 rounded-2xl p-6 shadow-xl flex-shrink-0 flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-2.5">
+                                <span class="text-2xl">🇯🇵</span>
+                                <div class="text-left">
+                                    <h4 class="font-bold text-white text-sm">Kenji Takahashi</h4>
+                                    <span class="text-[11px] text-emerald-400">Japan</span>
+                                </div>
+                            </div>
+                            <span class="text-amber-400 text-xs">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="text-gray-300 text-xs sm:text-sm italic leading-relaxed text-left">
+                            "We had a very safe and comfortable journey in Sri Lanka. The car was kept very clean every day and Sanka's driving was polite and careful. Even when our flight was delayed at night, he waited for us with a big smile. Arigato!"
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-emerald-900/60 flex justify-between items-center text-[10px] text-gray-400">
+                        <span>Verified Traveler</span>
+                        <span>Private Car Tour</span>
+                    </div>
+                </div>
+
+                <!-- Review 5 (Germany - Natural Style) -->
+                <div class="w-80 sm:w-96 bg-black/50 backdrop-blur-md border border-emerald-800/80 hover:border-amber-400/60 rounded-2xl p-6 shadow-xl flex-shrink-0 flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-2.5">
+                                <span class="text-2xl">🇩🇪</span>
+                                <div class="text-left">
+                                    <h4 class="font-bold text-white text-sm">Lukas Weber</h4>
+                                    <span class="text-[11px] text-emerald-400">Germany</span>
+                                </div>
+                            </div>
+                            <span class="text-amber-400 text-xs">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="text-gray-300 text-xs sm:text-sm italic leading-relaxed text-left">
+                            "Super reliable and very safe driving even on the crazy mountain roads around Nuwara Eliya. Never rushed us at Yala safari or waterfalls. Would definitely book with him again."
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-emerald-900/60 flex justify-between items-center text-[10px] text-gray-400">
+                        <span>Verified Traveler</span>
+                        <span>Wildlife & Hill Country</span>
+                    </div>
+                </div>
+
+
+                <!-- SET 2 (DUPLICATE FOR INFINITE SEAMLESS LOOP) -->
+                <div class="w-80 sm:w-96 bg-black/50 backdrop-blur-md border border-emerald-800/80 hover:border-amber-400/60 rounded-2xl p-6 shadow-xl flex-shrink-0 flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-2.5">
+                                <span class="text-2xl">🇬🇧</span>
+                                <div class="text-left">
+                                    <h4 class="font-bold text-white text-sm">Oliver & Emma</h4>
+                                    <span class="text-[11px] text-emerald-400">United Kingdom</span>
+                                </div>
+                            </div>
+                            <span class="text-amber-400 text-xs">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="text-gray-300 text-xs sm:text-sm italic leading-relaxed text-left">
+                            "Just got back home from a 10 day trip with Sanka. Honestly couldnt ask for a better driver! He helped us get the Kandy to Ella train tickets which were sold out everywhere, and always knew the best spots for lunch without tourist prices. Thanks mate!"
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-emerald-900/60 flex justify-between items-center text-[10px] text-gray-400">
+                        <span>Verified Traveler</span>
+                        <span>10-Day Round Tour</span>
+                    </div>
+                </div>
+
+                <div class="w-80 sm:w-96 bg-black/50 backdrop-blur-md border border-emerald-800/80 hover:border-amber-400/60 rounded-2xl p-6 shadow-xl flex-shrink-0 flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-2.5">
+                                <span class="text-2xl">🇮🇳</span>
+                                <div class="text-left">
+                                    <h4 class="font-bold text-white text-sm">Rahul Sharma & Family</h4>
+                                    <span class="text-[11px] text-emerald-400">India</span>
+                                </div>
+                            </div>
+                            <span class="text-amber-400 text-xs">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="text-gray-300 text-xs sm:text-sm italic leading-relaxed text-left">
+                            "Had an awesome 6 days trip across Kandy, Nuwara Eliya and Bentota. Sanka brother was very humble and took us to great pure veg Indian restaurants whenever we asked. Van was neat and comfortable for my parents too. Definitely recommended!"
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-emerald-900/60 flex justify-between items-center text-[10px] text-gray-400">
+                        <span>Verified Traveler</span>
+                        <span>Family Van Tour</span>
+                    </div>
+                </div>
+
+                <div class="w-80 sm:w-96 bg-black/50 backdrop-blur-md border border-emerald-800/80 hover:border-amber-400/60 rounded-2xl p-6 shadow-xl flex-shrink-0 flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-2.5">
+                                <span class="text-2xl">🇨🇳</span>
+                                <div class="text-left">
+                                    <h4 class="font-bold text-white text-sm">Wei Chen & Lin</h4>
+                                    <span class="text-[11px] text-emerald-400">China</span>
+                                </div>
+                            </div>
+                            <span class="text-amber-400 text-xs">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="text-gray-300 text-xs sm:text-sm italic leading-relaxed text-left">
+                            "Very good driver and guide! Sanka always arrived 10 minutes early every morning. He helped us buy fresh king coconut on the road and took many nice photos for us at Sigiriya and Galle Fort. Thank you so much!"
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-emerald-900/60 flex justify-between items-center text-[10px] text-gray-400">
+                        <span>Verified Traveler</span>
+                        <span>Cultural & South Coast</span>
+                    </div>
+                </div>
+
+                <div class="w-80 sm:w-96 bg-black/50 backdrop-blur-md border border-emerald-800/80 hover:border-amber-400/60 rounded-2xl p-6 shadow-xl flex-shrink-0 flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-2.5">
+                                <span class="text-2xl">🇯🇵</span>
+                                <div class="text-left">
+                                    <h4 class="font-bold text-white text-sm">Kenji Takahashi</h4>
+                                    <span class="text-[11px] text-emerald-400">Japan</span>
+                                </div>
+                            </div>
+                            <span class="text-amber-400 text-xs">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="text-gray-300 text-xs sm:text-sm italic leading-relaxed text-left">
+                            "We had a very safe and comfortable journey in Sri Lanka. The car was kept very clean every day and Sanka's driving was polite and careful. Even when our flight was delayed at night, he waited for us with a big smile. Arigato!"
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-emerald-900/60 flex justify-between items-center text-[10px] text-gray-400">
+                        <span>Verified Traveler</span>
+                        <span>Private Car Tour</span>
+                    </div>
+                </div>
+
+                <div class="w-80 sm:w-96 bg-black/50 backdrop-blur-md border border-emerald-800/80 hover:border-amber-400/60 rounded-2xl p-6 shadow-xl flex-shrink-0 flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-2.5">
+                                <span class="text-2xl">🇩🇪</span>
+                                <div class="text-left">
+                                    <h4 class="font-bold text-white text-sm">Lukas Weber</h4>
+                                    <span class="text-[11px] text-emerald-400">Germany</span>
+                                </div>
+                            </div>
+                            <span class="text-amber-400 text-xs">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="text-gray-300 text-xs sm:text-sm italic leading-relaxed text-left">
+                            "Super reliable and very safe driving even on the crazy mountain roads around Nuwara Eliya. Never rushed us at Yala safari or waterfalls. Would definitely book with him again."
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-emerald-900/60 flex justify-between items-center text-[10px] text-gray-400">
+                        <span>Verified Traveler</span>
+                        <span>Wildlife & Hill Country</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ADD REVIEW POP-UP MODAL -->
+    <div id="reviewModal" class="fixed inset-0 bg-black/85 z-[997] hidden items-center justify-center p-4 backdrop-blur-sm" onclick="closeReviewModal()">
+        <div class="bg-emerald-950 border-2 border-amber-400 rounded-2xl max-w-md w-full p-6 text-white relative shadow-2xl" onclick="event.stopPropagation()">
+            
+            <!-- Close Button -->
+            <button onclick="closeReviewModal()" class="absolute top-3 right-3 text-gray-400 hover:text-white text-2xl font-bold leading-none cursor-pointer">&times;</button>
+
+            <h3 class="font-serif text-xl font-extrabold text-amber-400 mb-1">Share Your Experience ✍️</h3>
+            <p class="text-xs text-gray-300 mb-4">We would love to hear about your journey with Sanka!</p>
+
+            <div class="space-y-3 text-left">
+                <div>
+                    <label class="block text-xs font-semibold text-gray-200 mb-1">Your Name *</label>
+                    <input type="text" id="rev-name" placeholder="e.g., John & Sarah" class="w-full px-3 py-2 rounded-lg bg-black/50 border border-emerald-800 text-white text-xs focus:outline-none focus:border-amber-400">
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-200 mb-1">Your Country *</label>
+                        <select id="rev-country" class="w-full px-3 py-2 rounded-lg bg-black/50 border border-emerald-800 text-white text-xs focus:outline-none focus:border-amber-400">
+                            <option value="🇬🇧|United Kingdom">🇬🇧 United Kingdom</option>
+                            <option value="🇮🇳|India">🇮🇳 India</option>
+                            <option value="🇨🇳|China">🇨🇳 China</option>
+                            <option value="🇯🇵|Japan">🇯🇵 Japan</option>
+                            <option value="🇩🇪|Germany">🇩🇪 Germany</option>
+                            <option value="🇦🇺|Australia">🇦🇺 Australia</option>
+                            <option value="🇫🇷|France">🇫🇷 France</option>
+                            <option value="🇳🇱|Netherlands">🇳🇱 Netherlands</option>
+                            <option value="🇺🇸|United States">🇺🇸 United States</option>
+                            <option value="🇨🇦|Canada">🇨🇦 Canada</option>
+                            <option value="🇮🇹|Italy">🇮🇹 Italy</option>
+                            <option value="🇪🇸|Spain">🇪🇸 Spain</option>
+                            <option value="🇱🇰|Sri Lanka">🇱🇰 Sri Lanka</option>
+                            <option value="🌍|International">🌍 Other Country</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-200 mb-1">Rating *</label>
+                        <select id="rev-stars" class="w-full px-3 py-2 rounded-lg bg-black/50 border border-emerald-800 text-amber-400 text-xs focus:outline-none focus:border-amber-400">
+                            <option value="⭐⭐⭐⭐⭐">⭐⭐⭐⭐⭐ (5/5)</option>
+                            <option value="⭐⭐⭐⭐">⭐⭐⭐⭐ (4/5)</option>
+                            <option value="⭐⭐⭐">⭐⭐⭐ (3/5)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-gray-200 mb-1">Your Review *</label>
+                    <textarea id="rev-text" rows="3" placeholder="Tell us about your trip..." class="w-full px-3 py-2 rounded-lg bg-black/50 border border-emerald-800 text-white text-xs focus:outline-none focus:border-amber-400"></textarea>
+                </div>
+
+                <button onclick="submitNewReview()" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold py-2.5 rounded-xl text-xs sm:text-sm transition shadow-lg mt-2 cursor-pointer">
+                    Post Review 🚀
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 10. BOOKING SECTION BANNER -->
+    <section id="booking-section" class="py-16 bg-gradient-to-b from-[#11302A] to-[#0A1F1C] text-white text-center border-t border-emerald-950">
+        <div class="max-w-md sm:max-w-lg mx-auto px-6">
+            <h2 class="font-serif text-2xl sm:text-4xl font-extrabold leading-tight mb-3">
+                Ready for Your Sri Lanka Adventure?
+            </h2>
+            <p class="text-xs sm:text-sm text-gray-300 mb-8 font-light leading-relaxed">
+                Let us plan the perfect journey across the Pearl of the Indian Ocean
+            </p>
+            <div class="space-y-4">
+                <label for="booking-toggle" class="cursor-pointer inline-block bg-amber-500 text-slate-900 px-8 py-3.5 rounded-xl font-extrabold text-base hover:bg-amber-400 transition shadow-lg">
+                    Book Your Tour
+                </label>
+                <a href="https://wa.me/94778967939?text=Hi%20Sanka!%20I%20want%20to%20plan%20a%20tour." target="_blank" class="w-full bg-ddGreen hover:bg-emerald-600 text-white font-bold py-3.5 rounded-full shadow-lg transition flex items-center justify-center gap-2 text-sm">
+                    <i class="fab fa-whatsapp text-lg"></i> Chat With Us
+                </a>
+            </div>
+        </div>
+    </section>
+<!-- PAYMENT METHODS SECTION -->
+    <section class="py-10 bg-[#071714] border-t border-emerald-950 text-white text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <h3 class="font-serif text-xl sm:text-2xl font-bold mb-2 text-amber-400">Accepted Payment Methods</h3>
+            <p class="text-xs text-gray-300 mb-6">Flexible and secure payment options for our international travelers</p>
+
+            <!-- Payment Icons / Badges Grid -->
+            <div class="flex flex-wrap justify-center items-center gap-4 sm:gap-6">
+                
+                <!-- 1. Cash -->
+                <div class="bg-black/40 border border-emerald-800/60 rounded-xl px-5 py-3 flex items-center gap-3 shadow-md">
+                    <i class="fas fa-money-bill-wave text-emerald-400 text-2xl"></i>
+                    <div class="text-left">
+                        <h4 class="text-xs font-bold text-white">Cash on Arrival</h4>
+                        <span class="text-[10px] text-gray-400">USD, EUR, GBP, LKR</span>
+                    </div>
+                </div>
+
+                <!-- 2. Bank Transfer -->
+                <div class="bg-black/40 border border-emerald-800/60 rounded-xl px-5 py-3 flex items-center gap-3 shadow-md">
+                    <i class="fas fa-university text-amber-400 text-2xl"></i>
+                    <div class="text-left">
+                        <h4 class="text-xs font-bold text-white">Bank Transfer</h4>
+                        <span class="text-[10px] text-gray-400"></span>
+                    </div>
+                </div>
+
+                
+
+                <!-- 4. Wise / Online -->
+                <div class="bg-black/40 border border-emerald-800/60 rounded-xl px-5 py-3 flex items-center gap-3 shadow-md">
+                    <i class="fas fa-globe text-emerald-400 text-2xl"></i>
+                    <div class="text-left">
+                        <h4 class="text-xs font-bold text-white">Online Transfers</h4>
+                        <span class="text-[10px] text-gray-400"></span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Note -->
+            <p class="text-[11px] text-gray-400 mt-6 italic">
+                * Advance booking deposits can be arranged securely via Bank Transfer or online methods. Balance can be paid in cash upon arrival.
+            </p>
+        </div>
+    </section>
+
+    <!-- SOCIAL MEDIA & CONTACT LINKS -->
+   <section id="contact" class="py-10 bg-[#0A1F1C] text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h3 class="font-serif text-2xl font-bold mb-4 text-ddGold">Connect With Sanka</h3>
+            <p class="text-xs text-gray-400 mb-8">Get in touch instantly via WhatsApp or check our channels below</p>
+
+            <div class="flex flex-wrap justify-center gap-4 sm:gap-6">
+                <!-- WhatsApp -->
+                <a href="https://wa.me/94778967939?text=Hello%20Sanka,%20I%20would%20like%20to%20inquire%20about%20a%20tour." target="_blank" class="flex items-center bg-green-600 hover:bg-green-700 text-white px-5 py-3 rounded-xl font-semibold shadow-md transition transform hover:-translate-y-1">
+                    <i class="fab fa-whatsapp text-2xl mr-2"></i> WhatsApp
+                </a>
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/share/19hAHZVrcR/" target="_blank" class="flex items-center bg-blue-600 hover:bg-blue-700 text-white px-5 py-3 rounded-xl font-semibold shadow-md transition transform hover:-translate-y-1">
+                    <i class="fab fa-facebook-f text-2xl mr-2"></i> Facebook
+                </a>
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/ceylon__journeys_with_sanka?srtk=amp6YWRxOW9yZ3Bl" target="_blank" class="flex items-center bg-gradient-to-r from-purple-600 via-pink-600 to-amber-500 hover:opacity-90 text-white px-5 py-3 rounded-xl font-semibold shadow-md transition transform hover:-translate-y-1">
+                    <i class="fab fa-instagram text-2xl mr-2"></i> Instagram
+                </a>
+                <!-- Gmail -->
+                <a href="mailto:ceylonjwithsanka@gmail.com?subject=Tour%20Inquiry&body=Hello%20Sanka,%20I%20want%20to%20book%20a%20tour." class="flex items-center bg-red-600 hover:bg-red-700 text-white px-5 py-3 rounded-xl font-semibold shadow-md transition transform hover:-translate-y-1">
+                    <i class="fas fa-envelope text-2xl mr-2"></i> Email Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black text-gray-500 text-xs text-center py-6 border-t border-gray-800">
+        <p>&copy; 2026 Ceylon Journeys With Sanka. All Rights Reserved.</p>
+    </footer>
+<!-- TRAVELER TRUST & SAFETY POP-UP NOTE -->
+    <div id="trustNoteModal" class="fixed inset-0 bg-black/80 z-[998] hidden items-center justify-center p-4 backdrop-blur-sm" onclick="closeTrustNote()">
+        <div class="bg-emerald-950 border-2 border-amber-400 rounded-2xl max-w-md w-full p-6 text-white relative shadow-2xl" onclick="event.stopPropagation()">
+            
+            <!-- Close Button -->
+            <button onclick="closeTrustNote()" class="absolute top-3 right-3 text-gray-400 hover:text-white text-2xl font-bold leading-none cursor-pointer">&times;</button>
+
+            <!-- Header Badge -->
+            <div class="flex items-center gap-3 mb-3">
+                <div class="w-11 h-11 rounded-full bg-amber-500/20 border border-amber-400/60 flex items-center justify-center text-xl flex-shrink-0">
+                    🛡️
+                </div>
+                <div class="text-left">
+                    <span class="text-[10px] uppercase tracking-widest text-amber-300 font-bold block">A Quick Note Before You Travel</span>
+                    <h3 class="font-serif text-lg sm:text-xl font-extrabold text-white leading-snug">Why Travelers Trust Us in Sri Lanka</h3>
+                </div>
+            </div>
+
+            <!-- Message Body -->
+            <div class="space-y-3 text-xs sm:text-sm text-gray-200 leading-relaxed text-left">
+                <p>
+                    Visiting a new country is exciting—and choosing the right travel partner can make or break your entire trip. Unfortunately, many operators and drivers in Sri Lanka focus only on quick money, hidden extras, or disappearing when problems arise, taking <strong class="text-amber-300">zero real responsibility</strong> for your journey.
+                </p>
+                <p class="bg-black/40 border-l-4 border-amber-400 p-3 rounded-r-lg text-emerald-100">
+                    With nearly <strong class="text-amber-400">10 years of hands-on experience</strong> guiding travelers across Sri Lanka, we do things differently. From the moment you land until your final goodbye, <strong class="text-white">we take full responsibility for your safety, comfort, and peace of mind.</strong>
+                </p>
+                <p class="text-gray-300 text-xs">
+                    Your holiday isn’t just another booking to us—it’s our reputation and your lifetime memory.
+                </p>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="mt-5 flex flex-col sm:flex-row gap-2.5">
+                <label for="booking-toggle" onclick="closeTrustNote()" class="flex-1 text-center cursor-pointer bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold py-2.5 px-4 rounded-xl text-xs sm:text-sm transition shadow-lg">
+                    Plan My Safe Trip 🚀
+                </label>
+                <button onclick="closeTrustNote()" class="py-2.5 px-4 rounded-xl border border-emerald-700 hover:bg-emerald-900/60 text-gray-200 text-xs font-semibold transition cursor-pointer">
+                    Continue Exploring
+                </button>
+            </div>
+        </div>
+    </div>
+<!-- FLOATING SPECIAL NOTICE PILL (BOTTOM RIGHT, ABOVE OFFER BUTTON) -->
+    <button onclick="openTrustNote()" title="Read Our Traveler Safety & Trust Notice"
+        class="fixed bottom-20 right-4 z-[990] bg-emerald-950/95 hover:bg-emerald-900 text-amber-300 border border-amber-400/70 px-3.5 py-2 rounded-full shadow-xl flex items-center gap-1.5 text-[11px] sm:text-xs font-bold transition transform hover:scale-105 cursor-pointer backdrop-blur-sm">
+        <span>🛡️</span>
+        <span>Special Notice</span>
+    </button>
+<!-- 1. COMPACT FLOATING "CLAIM 10% OFF" PILL BUTTON (BOTTOM-RIGHT) -->
+    <button onclick="openPromoModal()" class="fixed bottom-4 right-4 z-[990] bg-gradient-to-r from-amber-500 to-amber-400 hover:from-amber-400 hover:to-amber-300 text-slate-950 font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-full shadow-2xl border-2 border-emerald-950 flex items-center gap-2 transition transform hover:scale-105 cursor-pointer">
+        <span class="bg-emerald-950 text-amber-400 text-[10px] font-bold px-2 py-0.5 rounded-full">10% OFF</span>
+        <span>Claim Offer 🎉</span>
+    </button>
+
+    <!-- 2. PROMO OFFER DETAILS POP-UP MODAL -->
+    <div id="promoModal" class="fixed inset-0 bg-black/80 z-[996] hidden items-center justify-center p-4 backdrop-blur-sm" onclick="closePromoModal()">
+        <div class="bg-emerald-950 border-2 border-amber-400 rounded-2xl max-w-sm w-full p-6 text-white text-center relative shadow-2xl" onclick="event.stopPropagation()">
+            
+            <!-- Close Button -->
+            <button onclick="closePromoModal()" class="absolute top-3 right-3 text-gray-400 hover:text-white text-2xl font-bold leading-none cursor-pointer">&times;</button>
+
+            <!-- Top Icon -->
+            <div class="w-14 h-14 bg-amber-500/20 border border-amber-400/50 text-amber-400 rounded-full flex items-center justify-center mx-auto mb-3 text-2xl">
+                🎁
+            </div>
+
+            <h3 class="font-serif text-xl font-extrabold text-amber-400 mb-2">Get 10% OFF Your Tour!</h3>
+            
+            <p class="text-xs sm:text-sm text-gray-200 leading-relaxed mb-4">
+                Place an <strong class="text-white">online booking</strong> and make a small <strong class="text-amber-300">advance payment</strong> to secure your dates and enjoy an instant <strong class="text-emerald-400">10% discount</strong> on your total tour package!
+            </p>
+
+            <!-- Action Button (Closes Promo Modal & Opens Booking Form) -->
+            <label for="booking-toggle" onclick="closePromoModal()" class="block w-full cursor-pointer bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold py-3 px-4 rounded-xl text-xs sm:text-sm transition shadow-lg">
+                Book Online & Claim 10% OFF 🚀
+            </label>
+
+            <p class="text-[10px] text-gray-400 mt-3">* Valid for advance online reservations only.</p>
+        </div>
+    </div>
+
+    <!-- 3. JAVASCRIPT FOR PROMO MODAL -->
+    <script>
+        function openPromoModal() {
+            const modal = document.getElementById('promoModal');
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+
+        function closePromoModal() {
+            const modal = document.getElementById('promoModal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+    </script>
+
+    <!-- PURE CSS BOOKING POP-UP & FULL FORM -->
+    <input type="checkbox" id="booking-toggle" class="hidden peer" />
+
+    <div class="fixed inset-0 bg-black/75 z-[999] hidden peer-checked:flex items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+            
+            <!-- Close Button -->
+            <label for="booking-toggle" class="cursor-pointer absolute top-4 right-4 text-gray-500 hover:text-slate-900 text-2xl font-bold w-8 h-8 flex items-center justify-center rounded-full bg-gray-100 hover:bg-gray-200 transition">
+                &times;
+            </label>
+
+            <h3 class="text-2xl font-bold text-slate-800 font-serif mb-1">Book Your Tour</h3>
+            <p class="text-xs text-amber-600 font-medium mb-3">Fill in your travel details and Sanka will contact you instantly via WhatsApp.</p>
+            <div class="w-16 h-1 bg-amber-500 mb-5 rounded-full"></div>
+
+            <!-- WhatsApp Booking Form -->
+            <form class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold text-gray-700 mb-1">Your Full Name *</label>
+                    <input type="text" id="wa-name" required placeholder="John Doe" class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm text-slate-800 focus:outline-none focus:border-amber-500">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-gray-700 mb-1">WhatsApp Number (with Country Code) *</label>
+                    <input type="text" id="wa-contact" required placeholder="+94 77 123 4567" class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm text-slate-800 focus:outline-none focus:border-amber-500">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-700 mb-1">Tour Start Date *</label>
+                        <input type="date" id="wa-date" required class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm text-slate-800 focus:outline-none focus:border-amber-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-700 mb-1">Pickup Time *</label>
+                        <input type="time" id="wa-time" required class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm text-slate-800 focus:outline-none focus:border-amber-500">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-gray-700 mb-1">Pickup Location (Airport / Hotel / City) *</label>
+                    <select id="wa-location-select" onchange="checkCustomLocation(this)" class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm text-slate-800 focus:outline-none focus:border-amber-500 mb-2">
+                        <option value="Bandaranaike International Airport (CMB)">✈️ Bandaranaike International Airport (CMB)</option>
+                        <option value="Kandy City / Hotel">📍 Kandy City / Hotel</option>
+                        <option value="Colombo City / Hotel">📍 Colombo City / Hotel</option>
+                        <option value="Negombo Beach / Hotel">📍 Negombo Beach / Hotel</option>
+                        <option value="Ella Town / Hotel">📍 Ella Town / Hotel</option>
+                        <option value="Galle Fort / Hotel">📍 Galle Fort / Hotel</option>
+                        <option value="Mirissa Beach / Hotel">📍 Mirissa Beach / Hotel</option>
+                        <option value="custom">✏️ Other Custom Location (Type below)</option>
+                    </select>
+                    <input type="text" id="wa-custom-location" placeholder="Type your hotel name or city in Sri Lanka..." class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm text-slate-800 focus:outline-none focus:border-amber-500 hidden">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-700 mb-1">Select Vehicle *</label>
+                        <select id="wa-vehicle" class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm text-slate-800 focus:outline-none focus:border-amber-500">
+                            <option>Comfort Car (Prius / Axio / Premio)</option>
+                            <option>Budget Car (Wagon R / Alto)</option>
+                            <option>Toyota KDH Van</option>
+                            <option>Mini Bus / Rosa Coaster</option>
+                            <option>4x4 Safari Jeep</option>
+                            <option>Classic Tuk Tuk</option>
+                            <option>Scooter / Scooty</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-700 mb-1">Number of Passengers *</label>
+                        <select id="wa-passengers" class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm text-slate-800 focus:outline-none focus:border-amber-500">
+                            <option value="1 Passenger">1 Passenger</option>
+                            <option value="2 Passengers" selected>2 Passengers</option>
+                            <option value="3 Passengers">3 Passengers</option>
+                            <option value="4 Passengers">4 Passengers</option>
+                            <option value="5 Passengers">5 Passengers</option>
+                            <option value="6-10 Passengers">6 - 10 Passengers (Van/Bus)</option>
+                            <option value="10+ Passengers">10+ Passengers</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-gray-700 mb-1">Special Notes / Requirements</label>
+                    <textarea id="wa-notes" rows="2" placeholder="Flight number, baby seat needed, specific places to visit..." class="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm text-slate-800 focus:outline-none focus:border-amber-500"></textarea>
+                </div>
+
+                <!-- WhatsApp Submit Button -->
+                <button type="button" onclick="sendToWhatsApp()" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 rounded-xl text-sm transition shadow-lg flex items-center justify-center gap-2 cursor-pointer">
+                    <span>💬 Send Booking via WhatsApp</span>
+                </button>
+            </form>
+
+        </div>
+    </div>
+
+    <script>
+        // 1. Memories Slideshow/Marquee is handled by CSS Animation
+        
+        // 2. Custom Location Toggle
+        function checkCustomLocation(selectObj) {
+            const customInput = document.getElementById('wa-custom-location');
+            if (customInput) {
+                if (selectObj.value === 'custom') {
+                    customInput.classList.remove('hidden');
+                    customInput.required = true;
+                    customInput.focus();
+                } else {
+                    customInput.classList.add('hidden');
+                    customInput.required = false;
+                }
+            }
+        }
+
+        // 3. Send Booking Form Data to Sanka's WhatsApp
+        function sendToWhatsApp() {
+            const sankaWhatsAppNumber = "94778967939"; 
+
+            const name = document.getElementById('wa-name').value;
+            const contact = document.getElementById('wa-contact').value;
+            const date = document.getElementById('wa-date').value;
+            const time = document.getElementById('wa-time').value;
+            
+            let pickupLocation = 'Not specified';
+            const locSelect = document.getElementById('wa-location-select');
+            if (locSelect) {
+                if (locSelect.value === 'custom') {
+                    const customLoc = document.getElementById('wa-custom-location');
+                    pickupLocation = customLoc ? customLoc.value : 'Custom Location';
+                } else {
+                    pickupLocation = locSelect.value;
+                }
+            }
+
+            const vehicle = document.getElementById('wa-vehicle').value;
+            const passengers = document.getElementById('wa-passengers').value;
+            const notes = document.getElementById('wa-notes').value;
+
+            if (!name || !contact || !date) {
+                alert('Please fill in your Name, WhatsApp Number, and Tour Date!');
+                return;
+            }
+
+            const rawMessage = `✨ New Tour Booking Request ✨\n\n` +
+                               `👤 Name: ${name}\n` +
+                               `📞 WhatsApp: ${contact}\n` +
+                               `📅 Start Date: ${date}\n` +
+                               `⏰ Pickup Time: ${time || 'Not specified'}\n` +
+                               `📍 Pickup Location: ${pickupLocation}\n` +
+                               `🚗 Vehicle/Tour: ${vehicle}\n` +
+                               `👥 Passengers: ${passengers}\n` +
+                               `📝 Notes: ${notes || 'None'}`;
+
+            const encodedMessage = encodeURIComponent(rawMessage);
+            const whatsappURL = `https://api.whatsapp.com/send?phone=${sankaWhatsAppNumber}&text=${encodedMessage}`;
+            
+            window.open(whatsappURL, '_blank');
+        }
+
+        // 4. Memory Photo Lightbox Modal Functions (Full Screen View)
+        function openMemoryModal(imgSrc) {
+            const modal = document.getElementById('memoryModal');
+            const modalImg = document.getElementById('modalMemoryImg');
+            if (modal && modalImg) {
+                modalImg.src = imgSrc;
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+
+        function closeMemoryModal() {
+            const modal = document.getElementById('memoryModal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+// 5. Review Modal & Dynamic Add Review Functions
+        function openReviewModal() {
+            const modal = document.getElementById('reviewModal');
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+
+        function closeReviewModal() {
+            const modal = document.getElementById('reviewModal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        function submitNewReview() {
+            const name = document.getElementById('rev-name').value.trim();
+            const countryVal = document.getElementById('rev-country').value;
+            const stars = document.getElementById('rev-stars').value;
+            const text = document.getElementById('rev-text').value.trim();
+
+            if (!name || !text) {
+                alert('Please enter your name and review message!');
+                return;
+            }
+
+            const [flag, countryName] = countryVal.split('|');
+
+            // Create new review card HTML
+            const newCardHTML = `
+                <div class="w-80 sm:w-96 bg-black/60 backdrop-blur-md border-2 border-amber-400 rounded-2xl p-6 shadow-xl flex-shrink-0 flex flex-col justify-between transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div class="flex items-center gap-2.5">
+                                <span class="text-2xl">${flag}</span>
+                                <div class="text-left">
+                                    <h4 class="font-bold text-white text-sm">${name}</h4>
+                                    <span class="text-[11px] text-emerald-400">${countryName}</span>
+                                </div>
+                            </div>
+                            <span class="text-amber-400 text-xs">${stars}</span>
+                        </div>
+                        <p class="text-gray-200 text-xs sm:text-sm italic leading-relaxed text-left">
+                            "${text}"
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-emerald-900/60 flex justify-between items-center text-[10px] text-amber-300">
+                        <span>✨ Just Posted</span>
+                        <span>Verified Guest</span>
+                    </div>
+                </div>
+            `;
+
+            // Add the new review to the scrolling track
+            const track = document.getElementById('reviews-track');
+            if (track) {
+                track.insertAdjacentHTML('afterbegin', newCardHTML);
+            }
+
+            // Clear inputs & close modal
+            document.getElementById('rev-name').value = '';
+            document.getElementById('rev-text').value = '';
+            closeReviewModal();
+            alert('Thank you! Your review has been added to our wall. 🎉');
+        }
+// 6. Traveler Trust Pop-up Note (Auto once per session after 5s + Manual via Special Notice button)
+        function openTrustNote() {
+            const modal = document.getElementById('trustNoteModal');
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+
+        function closeTrustNote() {
+            const modal = document.getElementById('trustNoteModal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            if (!sessionStorage.getItem('trustNoteShown')) {
+                setTimeout(() => {
+                    openTrustNote();
+                    sessionStorage.setItem('trustNoteShown', 'true');
+                }, 5000);
+            }
+        });
+    </script>
